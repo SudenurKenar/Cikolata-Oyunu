@@ -1,0 +1,42 @@
+{
+  "$GMProject":"v1",
+  "%Name":"ŞÖKÖLET OYUNU",
+  "AudioGroups":[
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+  "configs":{
+    "children":[],
+    "name":"Default",
+  },
+  "defaultScriptType":1,
+  "Folders":[],
+  "ForcedPrefabProjectReferences":[],
+  "IncludedFiles":[],
+  "isEcma":false,
+  "LibraryEmitters":[],
+  "MetaData":{
+    "IDEVersion":"2026.0.0.15",
+  },
+  "name":"ŞÖKÖLET OYUNU",
+  "resources":[
+    {"id":{"name":"Font1","path":"fonts/Font1/Font1.yy",},},
+    {"id":{"name":"obj_bicak","path":"objects/obj_bicak/obj_bicak.yy",},},
+    {"id":{"name":"obj_ekmek_beyaz","path":"objects/obj_ekmek_beyaz/obj_ekmek_beyaz.yy",},},
+    {"id":{"name":"obj_ekmek_dilimi","path":"objects/obj_ekmek_dilimi/obj_ekmek_dilimi.yy",},},
+    {"id":{"name":"obj_game_controller","path":"objects/obj_game_controller/obj_game_controller.yy",},},
+    {"id":{"name":"obj_kol_sag","path":"objects/obj_kol_sag/obj_kol_sag.yy",},},
+    {"id":{"name":"obj_kol_sol","path":"objects/obj_kol_sol/obj_kol_sol.yy",},},
+    {"id":{"name":"obj_sokolet","path":"objects/obj_sokolet/obj_sokolet.yy",},},
+    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"scr_komut_icra_et","path":"scripts/scr_komut_icra_et/scr_komut_icra_et.yy",},},
+  ],
+  "resourceType":"GMProject",
+  "resourceVersion":"2.0",
+  "RoomOrderNodes":[
+    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+  ],
+  "templateType":"game",
+  "TextureGroups":[
+    {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+}
